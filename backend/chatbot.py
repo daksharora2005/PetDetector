@@ -18,7 +18,7 @@ class MockGuardBot:
 # === Real Logic (REST API) ===
 class PetGuardBot:
     def __init__(self):
-        self.api_key = os.environ.get("GEMINI_API_KEY", "AIzaSyDJCJhY_ltyqQA7UuLiDcMJa8y29v9AO4g")
+        self.api_key = os.environ.get("GEMINI_API_KEY", "")
         self.mock = MockGuardBot()
         self.base_url = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
         

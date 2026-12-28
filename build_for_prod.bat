@@ -27,5 +27,5 @@ echo    (Press Ctrl+C to stop)
 echo ----------------------------------------------------
 echo.
 
-set GEMINI_API_KEY=AIzaSyDJCJhY_ltyqQA7UuLiDcMJa8y29v9AO4g
+set GEMINI_API_KEY=""
 python backend/production.py

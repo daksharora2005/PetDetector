@@ -1,6 +1,6 @@
 @echo off
 echo Starting Pet Detector...
-set GEMINI_API_KEY=AIzaSyDJCJhY_ltyqQA7UuLiDcMJa8y29v9AO4g
+set GEMINI_API_KEY=""
 
 
 start "Backend Server" cmd /k "cd backend && uvicorn main:app --reload --port 8000"
